@@ -190,6 +190,6 @@ The longer-term physical research requires calibrated environmental models and i
 
 ## 8. Supporting documents and development history
 
-The repository's previously linked [position paper](docs/POSITION_PAPER.md), [mathematical derivations](docs/mathematical_proof.md) and [interactive portal](https://systemarchitect6v.github.io/Continuous-Medium-Navigation/) may contain earlier research formulations or demonstration calculations. Consult the current master specification and verified results for authoritative working definitions and validation boundaries. These supporting materials require separate alignment; an algebraic portal calculation is not physical conservation or navigation verification.
+The repository's previously linked [position paper](docs/POSITION_PAPER.md), [Board Briefing](docs/BOARD_BRIEFING.md) l](https://systemarchitect6v.github.io/Continuous-Medium-Navigation/) may contain earlier research formulations or demonstration calculations. Consult the current master specification and verified results for authoritative working definitions and validation boundaries. These supporting materials require separate alignment; an algebraic portal calculation is not physical conservation or navigation verification.
 
 Preserve earlier versions through Git history. Document revisions to physical assumptions, notation and model parameters in the common specification before changing dependent implementations or quantitative claims.
